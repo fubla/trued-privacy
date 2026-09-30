@@ -96,9 +96,11 @@
   switched it off, but not yet delivered because the device was offline, can still
   be sent the next time the app starts.</p>
   <p>Turning on <strong>Mission Mode</strong> stops all reporting regardless of that
-  setting — automatic crash reports included, and any already-captured report still
-  waiting to be sent, because it prevents the reporting library from starting at
-  all.</p>
+  setting — automatic crash reports included. While it stays on, a report already
+  captured and still waiting is never sent, because the reporting library does not
+  start at all. One exception: turning it on while the app is running and online
+  can let reports already waiting go out in the first two seconds, before the
+  library shuts down.</p>
 
   <h2>Contact</h2>
   <p>Heimo — <a href="mailto:contact@heimo.ai">contact@heimo.ai</a></p>
